@@ -1,0 +1,92 @@
+Technical Introduction to Cybersecurity 3.0 - ENGLISH
+Quiz: Endpoint Security
+Quiz: Endpoint Security
+
+Question 1 of 5
+
+- What is the primary concern about endpoint detection and response (EDR)?
+Select one:
+
+A- Speed at which it detects and handles polymorphic malware threats
+
+B- Inability to protect against web-based threats
+
+C- Inability to scan removable media
+
+D- Ease of installation and configuration compared to endpoint protection platforms
+
+_________THE CORRECT ANSWER IS (A)
+
+
+
+Question 2 of 5
+
+- What is usually performed by the endpoint detection and response (EDR) client and not by the endpoint protection platform (EPP) client?
+Select one:
+
+A- Automatic threat response
+
+B- Software updates
+
+C- Data loss prevention (DLP)
+
+D- Antivirus scanning
+
+__________THE CORRECT ANSWER IS (A)
+
+
+
+Question 3 of 5
+
+- What should you always do before allowing IoT and BYOD endpoints to connect to a secure network?
+Select one:
+
+A- Disable remote access to the device.
+
+B- Deny access to the secure network until the device is identified.
+
+C- Allow the device access to all networks to make it easier to integrate.
+
+D- Connect the device to the internal network to allow administrators to log in.
+
+__________THE CORRECT ANSWER IS (B)
+
+
+
+
+Question 4 of 5
+
+- Which three things should you use on all connected devices, if available? (Choose three.)
+Select one or more:
+
+A- Allow USB devices to copy files
+
+B- Full disk encryption (FDE)
+
+C- Manufacturer default password
+
+D- Auto-updates
+
+E- Endpoint protection platform client (EPP)
+
+F- BIOS
+
+__________THE CORRECT ANSWERS ARE (B, D, AND E)
+
+
+
+
+Question 5 of 5
+
+- What is the best tool to help counter polymorphic malware?
+Select one:
+
+A- Web filtering
+
+B- Endpoint detection and response (EDR)
+
+C- BIOS secured with a password
+
+D- Data loss prevention (DLP)
+
+__________THE CORRECT ANSWER IS (B)

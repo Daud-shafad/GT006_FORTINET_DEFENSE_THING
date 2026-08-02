@@ -1,0 +1,194 @@
+Technical Introduction to Cybersecurity 3.0 - ENGLISH
+Quiz: Cloud Security and Virtualization
+
+Quiz: Cloud Security and Virtualization
+Question 1 of 10
+
+- What is an example of Infrastructure-as-a-Service (IaaS)?
+Select one:
+
+A- Microsoft Office 365
+
+B- A virtual machine (VM)
+
+C- Netflix
+
+D- A VMWare player
+
+_________THE CORRECT ANSWER IS (B)
+
+
+
+
+
+Question 2 of 10
+
+- What is a multi-cloud environment?
+Select one:
+
+A- An environment that uses local and cloud-based virtual machines
+
+B- An environment that uses multiple operating systems in the cloud
+
+C- An environment that has applications hosted on different cloud platforms and vendors
+
+D- An environment that uses multiple virtual machines in the cloud
+
+__________THE CORRECT ANSWER IS (C)
+
+
+
+
+Question 3 of 10
+
+- What would you install in front of a protected cloud network to partition it from the internet?
+Select one:
+
+A- A security information and event management (SIEM) system
+
+B- A cloud access security broker (CASB)
+
+C- A router
+
+D- A web gateway
+
+E- A cloud native firewall
+
+__________THE CORRECT ANSWER IS (E)
+
+
+
+
+Question 4 of 10
+
+- Which security product allows visibility into a cloud environment and examines it for risk, threats, and compliance?
+Select one:
+
+A- Intrusion Detection
+
+B- Data Loss Prevention
+
+C- Packet Capture and Sniffing
+
+D- Cloud Native Protection
+
+__________THE CORRECT ANSWER IS (D)
+
+
+
+
+
+Question 5 of 10
+
+- Which two roles are responsible for securing cloud applications? (Choose two.)
+Select one or more:
+
+A- Application developer
+
+B- End user local machine
+
+C- Cloud provider
+
+D- Application end user
+
+__________THE CORRECT ANSWERS ARE (A AND C)
+
+
+
+
+
+Question 6 of 10
+
+- Which two actions should you take to secure your data in the cloud? (Choose two.)
+Select one or more:
+
+A- Implement data loss prevention (DLP).
+
+B- Secure access to data with authentication.
+
+C- Always back up to a secure universal serial bus (USB) device.
+
+D- Keep a local tape backup.
+
+E- Use only Hyper Text Transfer Protocol (HTTP) to transfer data.
+
+__________THE CORRECT ANSWER ARE (A AND B)
+
+
+
+
+
+Question 7 of 10
+
+- What runs on a laptop, desktop, or server, and allows you to create a virtual machine (VM)?
+Select one:
+
+A- A virtual disk
+
+B- A hypervisor
+
+C- A basic input/output system (BIOS)
+
+D- Random access memory (RAM)
+
+__________THE CORRECT ANSWER IS (B)
+
+
+
+
+Question 8 of 10
+
+- Why do virtual machines (VMs) increase the potential attack surface?
+Select one:
+
+A- More network traffic increases bandwidth usage.
+
+B- More data used increases risk of corruption.
+
+C- More computers increase the risk of compromise.
+
+D- More resources used increases power consumption.
+
+__________THE CORRECT ANSWER IS (C)
+
+
+
+
+Question 9 of 10
+
+- Which type of proxy sits in front of the protected server and brokers connections before allowing traffic to pass to its destination?
+Select one:
+
+A- Router proxy
+
+B- Broker proxy
+
+C- Reverse proxy
+
+D- Forward proxy
+
+__________THE CORRECT ANSWER IS (C)
+
+
+
+
+Question 10 of 10
+
+- Which three security devices are hosted in the cloud? (Choose three.)
+Select one or more:
+
+A- A firewall
+
+B- An antivirus scanner
+
+C- A web server
+
+D- A file share server
+
+E- A network accelerator
+
+F- An email gateway
+
+__________THE CORRECT ANSWERS ARE (A, B, AND F)
+
+
